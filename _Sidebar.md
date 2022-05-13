@@ -6,7 +6,7 @@
 - [Project Idea](#project-idea)
 - [Links](#links)
 
-## [General Info](General Info)
+## [General Info](General-Info)
 
 - [Repository Organization](#repository-organization)
 - [Git Workflow](#git-workflow)
