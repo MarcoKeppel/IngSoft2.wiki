@@ -1,12 +1,12 @@
 # Table of Contents
 
-## [Home](wiki/Home)
+## [Home](Home)
 
 - [Team Members](#team-members)
 - [Project Idea](#project-idea)
 - [Links](#links)
 
-## [General Info](general-info)
+## [General Info](General Info)
 
 - [Repository Organization](#repository-organization)
 - [Git Workflow](#git-workflow)
