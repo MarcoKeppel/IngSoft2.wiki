@@ -15,7 +15,7 @@
 
 ## [Sprint #1][sprint-1]
 
-- [Goal](#goal)
+- [Goal][sprint-1/goal]
 - [Sprint Planning](#sprint-planning)
 - [Test Cases](#test-cases)
 - [Sprint Review](#sprint-review)
