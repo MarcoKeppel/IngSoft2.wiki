@@ -13,7 +13,7 @@
 - [Product Backlog](#product-backlog)
 - [Definition of Done](#definition-of-done)
 
-## [Sprint #1](sprint-#1)
+## [Sprint #1](sprint-1)
 
 - [Goal](sprint-#1/#goal)
 - [Sprint Planning](#sprint-planning)
@@ -24,4 +24,4 @@
 
 [home]: https://github.com/MarcoKeppel/IngSoft2/wiki/Home
 [general-info]: https://github.com/MarcoKeppel/IngSoft2/wiki/General-Info
-[sprint-#1]: https://github.com/MarcoKeppel/IngSoft2/wiki/Sprint-%231
+[sprint-1]: https://github.com/MarcoKeppel/IngSoft2/wiki/Sprint-%231
