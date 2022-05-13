@@ -1,19 +1,19 @@
 # Table of Contents
 
-## [Home](homes)
+## [Home][home]
 
 - [Team Members](#team-members)
 - [Project Idea](#project-idea)
 - [Links](#links)
 
-## [General Info](general-info)
+## [General Info][general-info]
 
 - [Repository Organization](#repository-organization)
 - [Git Workflow](#git-workflow)
 - [Product Backlog](#product-backlog)
 - [Definition of Done](#definition-of-done)
 
-## [Sprint #1](sprint-1)
+## [Sprint #1][sprint-1]
 
 - [Goal](sprint-#1/#goal)
 - [Sprint Planning](#sprint-planning)
