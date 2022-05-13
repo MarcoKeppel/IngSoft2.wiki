@@ -1,6 +1,6 @@
 # Table of Contents
 
-## [Home](home)
+## [Home](Home)
 
 - [Team Members](#team-members)
 - [Project Idea](#project-idea)
