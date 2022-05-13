@@ -1,36 +1,27 @@
 # Table of Contents
 
-<details>
-<summary><h2>
-<a href="https://github.com/MarcoKeppel/IngSoft2/wiki">Home</a>
-</h2></summary>
+## [Home](home)
 
 - [Team Members](#team-members)
 - [Project Idea](#project-idea)
 - [Links](#links)
 
-</details>
-
-<details>
-<summary><h2>
-<a href="https://github.com/MarcoKeppel/IngSoft2/wiki/General-Info">General Info</a>
-</h2></summary>
+## [General Info](general-info)
 
 - [Repository Organization](#repository-organization)
 - [Git Workflow](#git-workflow)
 - [Product Backlog](#product-backlog)
 - [Definition of Done](#definition-of-done)
 
-</details>
+## [Sprint #1](sprint-#1)
 
-<details>
-<summary><h2>
-<a href="https://github.com/MarcoKeppel/IngSoft2/wiki/Sprint-%231">Sprint #1</a>
-</h2></summary>
+- [Goal](#goal)
+- [Sprint Planning](#sprint-planning)
+- [Test Cases](#test-cases)
+- [Sprint Review](#sprint-review)
+- [Product Backlog Refinement](#product-backlog-refinement)
+- [Sprint Retrospective](#sprint-retrospective)
 
-- [Repository Organization](#repository-organization)
-- [Git Workflow](#git-workflow)
-- [Product Backlog](#product-backlog)
-- [Definition of Done](#definition-of-done)
-
-</details>
+[home]: https://github.com/MarcoKeppel/IngSoft2/wiki/Home
+[general-info]: https://github.com/MarcoKeppel/IngSoft2/wiki/General-Info
+[sprint-#1]: https://github.com/MarcoKeppel/IngSoft2/wiki/Sprint-%231
