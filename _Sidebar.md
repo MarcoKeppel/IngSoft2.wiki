@@ -13,7 +13,7 @@
 - [Product Backlog](#product-backlog)
 - [Definition of Done](#definition-of-done)
 
-## [Sprint #1](sprint-#1)
+## [Sprint #1](Sprint-#1)
 
 - [Goal](#goal)
 - [Sprint Planning](#sprint-planning)
