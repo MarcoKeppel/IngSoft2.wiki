@@ -2,25 +2,25 @@
 
 ## [Home][home]
 
-- [Team Members](#team-members)
-- [Project Idea](#project-idea)
-- [Links](#links)
+- Team Members
+- Project Idea
+- Links
 
 ## [General Info][general-info]
 
-- [Repository Organization](#repository-organization)
-- [Git Workflow](#git-workflow)
-- [Product Backlog](#product-backlog)
-- [Definition of Done](#definition-of-done)
+- Repository Organization
+- Git Workflow
+- Product Backlog
+- Definition of Done
 
 ## [Sprint #1][sprint-1]
 
-- [Goal][sprint-1/goal]
-- [Sprint Planning](#sprint-planning)
-- [Test Cases](#test-cases)
-- [Sprint Review](#sprint-review)
-- [Product Backlog Refinement](#product-backlog-refinement)
-- [Sprint Retrospective](#sprint-retrospective)
+- Goal
+- Sprint Planning
+- Test Cases
+- Sprint Review
+- Product Backlog Refinement
+- Sprint Retrospective
 
 [home]: https://github.com/MarcoKeppel/IngSoft2/wiki/Home
 [general-info]: https://github.com/MarcoKeppel/IngSoft2/wiki/General-Info
