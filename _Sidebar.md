@@ -1,6 +1,6 @@
 # Table of Contents
 
-## [Home](home)
+## [Home](homes)
 
 - [Team Members](#team-members)
 - [Project Idea](#project-idea)
@@ -22,6 +22,6 @@
 - [Product Backlog Refinement](#product-backlog-refinement)
 - [Sprint Retrospective](#sprint-retrospective)
 
-[home]: https://github.com/MarcoKeppel/IngSoft2/wiki/Home
+[homes]: https://github.com/MarcoKeppel/IngSoft2/wiki/Home
 [general-info]: https://github.com/MarcoKeppel/IngSoft2/wiki/General-Info
 [sprint-1]: https://github.com/MarcoKeppel/IngSoft2/wiki/Sprint-%231
