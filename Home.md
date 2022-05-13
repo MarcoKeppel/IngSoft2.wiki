@@ -1,4 +1,13 @@
-## Team members
+<details>
+<summary>Table of Contents</summary>
+
+- [Team Members](#team-members)
+- [Project Idea](#project-idea)
+- [Links](#links)
+
+</details>
+
+## Team Members
 
 * Keppel Marco         209948
 * Lombardi Daniel      209754
