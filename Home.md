@@ -9,10 +9,12 @@
 
 ## Team Members
 
-* Keppel Marco         209948
-* Lombardi Daniel      209754
-* Rossi Gioele         209224
-* Valentini Ivan       209939
+| Nome | E-mail | GitHub |
+| --- | --- | --- |
+| Keppel Marco | marco.keppel@studenti.unitn.it | https://github.com/MarcoKeppel |
+| Lombardi Daniel | daniel.lombardi@studenti.unitn.it | https://github.com/DanielLombardi27 |
+| Rossi Gioele | gioele.rossi@studenti.unitn.it | https://github.com/giotappo |
+| Valentini Ivan | ivan.valentini-1@studenti.unitn.it | https://github.com/IvanValentini |
 
 ## Project Idea
 
