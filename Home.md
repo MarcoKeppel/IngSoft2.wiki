@@ -25,5 +25,5 @@
 ## Links
 
 - [Github Repository](https://github.com/MarcoKeppel/IngSoft2)
-- [Apiary](#)
-- [Heroku](#)
+- [Apiary](#) `TODO`
+- [Heroku](#) `TODO`
