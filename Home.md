@@ -24,6 +24,8 @@
 
 ## Links
 
-- [Github Repository](https://github.com/MarcoKeppel/IngSoft2)
+- Github Repositories
+    - backend: https://github.com/MarcoKeppel/IngSoft2
+    - Frontend: https://github.com/MarcoKeppel/IngSoft2_frontend 
 - [Apiary](#) `TODO`
 - [Heroku](#) `TODO`
