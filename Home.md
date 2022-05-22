@@ -25,7 +25,7 @@
 ## Links
 
 - Github Repositories
-    - backend: https://github.com/MarcoKeppel/IngSoft2
+    - Backend: https://github.com/MarcoKeppel/IngSoft2
     - Frontend: https://github.com/MarcoKeppel/IngSoft2_frontend 
-- [Apiary](#) `TODO`
-- [Heroku](#) `TODO`
+- Apiary: https://discoveroo.docs.apiary.io/
+- Heroku: `TODO`
