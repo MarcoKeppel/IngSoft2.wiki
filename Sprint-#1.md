@@ -21,7 +21,7 @@
 ## Sprint Planning
 
 <details>
-<summary><h3>Product Backlog </h3><sub><sup>(click per espandere)</sup></sub></summary>
+<summary><h3>Product Backlog</h3> <sub><sup>(click per espandere)</sup></sub></summary>
 
 | ID | Nome | User story | Priorità | Estimate | How to demo |
 | :-: | --- | --- | :-: | :-: | --- |
