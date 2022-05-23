@@ -20,6 +20,8 @@
 
 ## Sprint Planning
 
+Discussione riguardo le funzionalità da implementare. Divisione delle user stories in singoli task. Il frutto del planning è il documento sotto riportato.
+
 ### Sprint Backlog
 
 Link al documento [Google Sheets](https://docs.google.com/spreadsheets/d/1ZAjVjeWJWjEz5rJLf0U2dwQ53uXOzJIoNrzuK5S1dCQ/edit?usp=sharing)
