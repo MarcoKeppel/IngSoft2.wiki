@@ -22,11 +22,11 @@
 
 ### Sprint Backlog
 
-```TODO```
+Link al documento [Google Sheets](https://docs.google.com/spreadsheets/d/1ZAjVjeWJWjEz5rJLf0U2dwQ53uXOzJIoNrzuK5S1dCQ/edit?usp=sharing)
 
 ## Test Cases
 
-Link al documento su [Google Sheets](https://docs.google.com/spreadsheets/d/1oDi7OsawLKL-MzYElj6Erw3j9y2Rozr0RmVYbJYK1u0/edit?usp=sharing)
+Link al documento [Google Sheets](https://docs.google.com/spreadsheets/d/1oDi7OsawLKL-MzYElj6Erw3j9y2Rozr0RmVYbJYK1u0/edit?usp=sharing)
 
 ## Sprint Review
 
