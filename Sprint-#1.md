@@ -30,4 +30,7 @@
 
 ## Product Backlog Refinement
 
+Cambiamenti al product backlog:
+- invertite le priorità degli elementi con ID 4 (Interazione con la community) e ID 5 (Galleria)
+
 ## Sprint Retrospective
