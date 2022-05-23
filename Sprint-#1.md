@@ -39,7 +39,7 @@ Durante questo primo sprint sono state implementate le funzionalità di base del
 
 Le funzionalità implementate sono state testate da tutti i membri del team, e sono risultate funzionanti.
 
-Alcune funzionalità sono ancora mancanti (soprattutto per quanto riguarda il frontend). L'esperienza utente è ancora molto rudimentale e necessita miglioramenti (da notare che il focus principale di questo progetto è la parte di backend).
+La principale sofferenza di questo sprint, come era stato previsto, è la parte che riguarda l’UI, dato che le funzionalità vengono presentate con un'esperienza utente ancora molto rudimentale e con necessità di miglioramenti (il front end è minimale).
 
 ## Product Backlog Refinement
 
