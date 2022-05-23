@@ -20,7 +20,7 @@
 
 ## Sprint Planning
 
-Discussione riguardo le funzionalità da implementare. Divisione delle user stories in singoli task. Il frutto del planning è il documento sotto riportato.
+Discussione riguardo le funzionalità da implementare. Divisione delle user stories in singoli task. Il frutto del planning è il documento sotto riportato ([Sprint Backlog](#sprint-backlog)).
 
 ### Sprint Backlog
 
