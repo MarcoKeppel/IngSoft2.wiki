@@ -20,7 +20,7 @@
 
 ### Discoveroo
 
-`TODO`
+Realizzazione di un servizio che permetta alla sua community di identificare luoghi di montagna del territorio tramite delle foto che vengono caricate dagli utenti stessi. L’interazione tra utenti è incoraggiata tramite l’inserimento di un sistema a punti che permette di ottenere sconti e agevolazioni varie negli stabilimenti aderenti.
 
 ## Links
 
