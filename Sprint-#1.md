@@ -12,10 +12,10 @@
 
 ## Goal
 
-- [x] impostazione ambiente di lavoro
-- [x] decisione architettura API e DB
-- [x] creare un sistema di DB e API (prima versione) funzionanti (seppur con funzionalità ridotte/incomplete)
-- [ ] prima bozza semi-funzionante di UI, utile per testing)
+- impostazione ambiente di lavoro
+- decisione architettura API e DB
+- creare un sistema di DB e API (prima versione) funzionanti (seppur con funzionalità ridotte/incomplete)
+- prima bozza semi-funzionante di UI, utile per testing)
 
 
 ## Sprint Planning
