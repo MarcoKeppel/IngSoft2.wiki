@@ -26,6 +26,8 @@
 
 ## Test Cases
 
+Link al documento su [Google Sheets](https://docs.google.com/spreadsheets/d/1oDi7OsawLKL-MzYElj6Erw3j9y2Rozr0RmVYbJYK1u0/edit?usp=sharing)
+
 ## Sprint Review
 
 ## Product Backlog Refinement
