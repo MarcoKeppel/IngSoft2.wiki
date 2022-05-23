@@ -30,7 +30,12 @@ Link al documento [Google Sheets](https://docs.google.com/spreadsheets/d/1oDi7Os
 
 ## Sprint Review
 
-Durante questo primo sprint sono state implementate le funzionalità di base dell'applicazione. Le funzionalità implementate sono state testate da tutti i membri del team, e sono risultate funzionanti.
+Durante questo primo sprint sono state implementate le funzionalità di base dell'applicazione:
+- login/registrazione
+- caricamento immagine
+- recupero galleria immagini
+
+Le funzionalità implementate sono state testate da tutti i membri del team, e sono risultate funzionanti.
 
 Alcune funzionalità sono ancora mancanti (soprattutto per quanto riguarda il frontend). L'esperienza utente è ancora molto rudimentale e necessita miglioramenti (da notare che il focus principale di questo progetto è la parte di backend).
 
