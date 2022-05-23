@@ -12,6 +12,10 @@
 
 ## Git Workflow
 
+Di seguito una descrizione del workflow che abbiamo adottato per questo progetto.
+- ```main```: l'obiettivo è quello di avere un branch che sia sempre deployable, aggiornato con elevata frequenza (per permettere continuous integration)
+- Per ogni funzionalità viene creato un branch dedicato. Una volta finito lo sviluppo (compreso testing), il branch può essere oggetto di una pull request verso il ```main```. Verrà poi testato da altri componenti del team ed approvato per il merge.
+
 ## Product Backlog
 
 | ID | Nome | User story | Priorità | Estimate | How to demo |
@@ -26,3 +30,8 @@
 | 8 | Vantaggi                     | Come utente voglio poter utilizzare i punti accumulati per ottenere dei vantaggi come sconti e agevolazioni.                                              | 60 | 2 | Cliccando sul pulsante dei punti dal profilo dell’utente, l’utente viene redirezionato su una pagina dove può generare un codice sconto da usare in negozio cliccando sul pulsante del negozio per cui vuole generare lo sconto.                 |
 
 ## Definition of Done
+
+Una funzionalità può essere definita "done" quando:
+- il codice è completamente committato e commentato/documentato (vedere documentazione su Apiary, [sezione link della Home](https://github.com/MarcoKeppel/IngSoft2/wiki#links))
+- la funzionalità è stata testata, il corretto funzionamento verificato, e il codice unito al branch ```main``` tramite una pull request
+- la funzionalità è stata brevemente descritta e presentata durante un daily scrum meeting
