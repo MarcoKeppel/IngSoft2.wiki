@@ -10,6 +10,8 @@
 
 ## Repository Organization
 
+```TODO```
+
 ## Git Workflow
 
 Di seguito una descrizione del workflow che abbiamo adottato per questo progetto.
