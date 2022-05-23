@@ -15,7 +15,7 @@
 - ```src/app/models```: contiene i modelli di Mongoose ([npm](https://www.npmjs.com/package/mongoose))
 - ```src/app/files```: contiene i files (immagini) caricati dagli utenti (NB: viene ignorata da Git tramite .gitignore, per non introdurre file inutili sulla repository)
 - ```src/static```: contiene i file statici ```.html```, ```.cs```, e ```.js```
-- il frontend finale è contenuto in un'altra repo (v. [sezione link della Home](https://github.com/MarcoKeppel/IngSoft2/wiki#links))
+- il frontend finale è contenuto in un'altra repository (v. [sezione link della Home](https://github.com/MarcoKeppel/IngSoft2/wiki#links))
 
 ## Git Workflow
 
