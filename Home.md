@@ -25,7 +25,7 @@ Realizzazione di un servizio che permetta alla sua community di identificare luo
 ## Links
 
 - Github Repositories
-    - Backend: https://github.com/MarcoKeppel/IngSoft2
-    - Frontend: https://github.com/MarcoKeppel/IngSoft2_frontend 
+    - Backend + Frontend: https://github.com/MarcoKeppel/IngSoft2
+    <!-- - Frontend: https://github.com/MarcoKeppel/IngSoft2_frontend -->
 - Apiary: https://discoveroo.docs.apiary.io/
 - Heroku: https://discoveroo.herokuapp.com/
