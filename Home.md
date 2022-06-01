@@ -28,4 +28,4 @@ Realizzazione di un servizio che permetta alla sua community di identificare luo
     - Backend: https://github.com/MarcoKeppel/IngSoft2
     - Frontend: https://github.com/MarcoKeppel/IngSoft2_frontend 
 - Apiary: https://discoveroo.docs.apiary.io/
-- Heroku: `TODO`
+- Heroku: https://discoveroo.herokuapp.com/
