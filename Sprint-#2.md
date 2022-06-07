@@ -50,7 +50,7 @@ Durante questo sprint sono state sperimentate tecniche di sviluppo agile. Durant
 - È importante definire un branch workflow in modo dettagliato. Una definizione troppo larga risulta in problemi/confusione quando si deve andare a tracciare (ad esempio) un cambiamento.
 - Ancora una volta, così come per lo sprint #1, prioritizzando le funzionalità di backend/API la UI è risultata molto rudimentale.
 
-Qualche "spunto" per iniziare al meglio il prossimo sprint (#2):
+Qualche "spunto" per iniziare al meglio il prossimo sprint (#3):
 - Definire un formato comune per Issues, Pull Requests, ..., in modo da rendere più coerenti Issues/PR creati da diversi membri del team. Questo aiuta ad identificare in maniera più efficiente i cambiamenti apportati al codice.
 
 ## Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
