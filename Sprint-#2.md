@@ -57,4 +57,4 @@ Qualche "spunto" per iniziare al meglio il prossimo sprint (#2):
 
 ## Conclusioni
 
-Il progetto ci ha permesso di studiare a fondo il funzionamento di nodejs con il framework express e mettere in pratica le nozioni imparate sullo sviluppo agile e in team. Le feature di maggiore priorità sono state implementate e il testing si è rivelato cruciale per verificare che tutto funzionasse correttamente.
+Il progetto ci ha permesso di studiare a fondo il funzionamento di nodejs con il framework express e mettere in pratica le nozioni imparate sullo sviluppo agile e in team. Le feature di maggiore priorità sono state implementate e il testing si è rivelato cruciale per verificarne il funzionamento corretto.
