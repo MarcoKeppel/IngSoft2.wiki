@@ -12,11 +12,10 @@
 
 ## Goal
 
-- impostazione ambiente di lavoro
-- decisione architettura API e DB
-- creare un sistema di DB e API (prima versione) funzionanti (seppur con funzionalità ridotte/incomplete)
-- prima bozza semi-funzionante di UI, utile per testing)
-
+- implementare più a fondo le funzionalità/API
+- completare l'interfaccia utente, in modo da esporre tutte le funzionalità delle API
+- implementare testing
+- implementare continuous integration tramite GitHub Actions
 
 ## Sprint Planning
 
@@ -32,19 +31,16 @@ Link al documento [Google Sheets](https://docs.google.com/spreadsheets/d/1oDi7Os
 
 ## Sprint Review
 
-Durante questo primo sprint sono state implementate le funzionalità di base dell'applicazione:
-- login/registrazione
-- caricamento immagine
-- recupero galleria immagini
+Durante questo secondo sprint sono state completate le funzionalità implementate (o parzialmente implementate) nel corso del primo sprint, e sono state aggiunte nuove funzionalità.
 
-Le funzionalità implementate sono state testate da tutti i membri del team, e sono risultate funzionanti.
+Le funzionalità implementate sono state testate dal team. È stato inoltre implementato un processo di testing automatico (verrà discusso più nel dettaglio successivamente)
 
-La principale sofferenza di questo sprint, come era stato previsto, è la parte che riguarda l’UI, dato che le funzionalità vengono presentate con un'esperienza utente ancora molto rudimentale e con necessità di miglioramenti (il front end è minimale).
+Il front end è rimasto piuttosto rudimentale, seppur completamente funzionante. Il tempo è stato dedicato principalmente all'implementazione delle API.
 
 ## Product Backlog Refinement
 
 Cambiamenti al product backlog:
-- invertite le priorità degli elementi con ID 4 (Interazione con la community) e ID 5 (Galleria)
+- aggiunte alcune nuove funzionalità (`TODO:` descrivere quali, es. logout)
 
 ## Sprint Retrospective
 
@@ -55,5 +51,4 @@ Durante questo sprint sono state sperimentate tecniche di sviluppo agile. Durant
 - Come ci aspettavamo, prioritizzando le funzionalità di backend/API, la UI è risultata molto rudimentale.
 
 Qualche "spunto" per iniziare al meglio il prossimo sprint (#2):
-- Definire nel dettaglio l'architettura/interfaccia di una funzionalità prima di iniziare a scrivere l'implementazione.
-- Continuare a mantenere aggiornata la documentazione delle API.
+- Definire un formato comune per Issues, Pull Requests, ..., in modo da rendere più coerenti Issues/PR creati da diversi membri del team. Questo aiuta ad identificare in maniera più efficiente i cambiamenti apportati al codice.
