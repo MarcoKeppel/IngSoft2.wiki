@@ -22,6 +22,9 @@
 - Product Backlog Refinement
 - Sprint Retrospective
 
+## [Sprint #2][sprint-2]
+
 [home]: https://github.com/MarcoKeppel/IngSoft2/wiki/Home
 [general-info]: https://github.com/MarcoKeppel/IngSoft2/wiki/General-Info
 [sprint-1]: https://github.com/MarcoKeppel/IngSoft2/wiki/Sprint-%231
+[sprint-2]: https://github.com/MarcoKeppel/IngSoft2/wiki/Sprint-%232
