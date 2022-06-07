@@ -13,7 +13,8 @@
 - ```./```: contiene l'intero progetto Node.js che compone l'applicazione
 - ```app/```: contiene le varie routes dell'applicazione express ([npm](https://www.npmjs.com/package/express))
 - ```app/models/```: contiene i modelli di Mongoose ([npm](https://www.npmjs.com/package/mongoose))
-- ```app/files/```: contiene i files (immagini) caricati dagli utenti (NB: viene ignorata da Git tramite .gitignore, per non introdurre file inutili sulla repository)
+- ~```app/files/```: contiene i files (immagini) caricati dagli utenti (NB: viene ignorata da Git tramite .gitignore, per non introdurre file inutili sulla repository)~<br>
+I file sono memorizzati all'interno del DB per via del filesystem di Heroku, il quale non mantiene i file caricati (vedi https://help.heroku.com/K1PPS2WM/why-are-my-file-uploads-missing-deleted-from-the-application)
 - ```static/```: contiene i file statici ```.html```, ```.cs```, e ```.js```
 - ~~il frontend finale è contenuto in un'altra repository (v. [sezione link della Home](https://github.com/MarcoKeppel/IngSoft2/wiki#links))~~
 
