@@ -45,8 +45,8 @@ Cambiamenti al product backlog:
 ## Sprint Retrospective
 
 Durante questo sprint sono state sperimentate tecniche di sviluppo agile. Durante la riunione di sprint retrospective sono state effettuate alcune osservazioni riguardo alle metodologie di sviluppo adottate dal team:
-- Aggiornarsi costantemente, comunicare nuove funzionalità sviluppati e/o cambiamenti effettuati, è di vitale importanza per lo sviluppo di codice di alta qualità.
 - È importante mantenere aggiornata l'assegnazione dei vari task, in modo da non creare confusione e sovrapposizione di lavoro (due persone che inconsapevolmente sviluppano la stessa funzionalità in contemporanea)
+- È importante definire un branch workflow in modo dettagliato. Una definizione troppo larga risulta in problemi/confusione quando si deve andare a tracciare (ad esempio) un cambiamento.
 - Ancora una volta, così come per lo sprint #1, prioritizzando le funzionalità di backend/API la UI è risultata molto rudimentale.
 
 Qualche "spunto" per iniziare al meglio il prossimo sprint (#2):
