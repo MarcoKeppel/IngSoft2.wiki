@@ -23,7 +23,7 @@ Discussione riguardo le funzionalità da implementare. Divisione delle user stor
 
 ### Sprint Backlog
 
-Link al documento [Google Sheets](https://docs.google.com/spreadsheets/d/1ZAjVjeWJWjEz5rJLf0U2dwQ53uXOzJIoNrzuK5S1dCQ/edit?usp=sharing)
+Link al documento [Google Sheets](https://docs.google.com/spreadsheets/d/1ZAjVjeWJWjEz5rJLf0U2dwQ53uXOzJIoNrzuK5S1dCQ/edit#gid=1090900742)
 
 ## Test Cases
 
