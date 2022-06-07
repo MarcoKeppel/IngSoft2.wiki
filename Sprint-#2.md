@@ -55,6 +55,35 @@ Qualche "spunto" per iniziare al meglio il prossimo sprint (#2):
 
 ## Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
 
+### Tecnologie utilizzate
+
+Per la realizzazione di questo progetto abbiamo utilizzato le seguenti tecnologie:
+- Node.js
+- Express
+- Mongoose
+- MongoDB (MongoDB Atlas)
+
+Per la parte di testing:
+- Jest
+- Supertest
+- Node-fetch
+
+Per la parte di Continuous Integration e Continuous Deployment@
+- Heroku
+- GitHub Actions
+
+Per il frontend è stato utilizzato del semplice HTML con JavaScript.
+
+### Funzionamento CI/CD
+
+Quando avviene un cambiamento al branch `main`, vengono eseguite le suites di test. Se tutti i test passano, viene eseguito il deploy automatico su Heroku.
+
+Il funzionamento di tale azione automatizzata è descritto all'interno del file `.github/workflows/node.js.yml` presente nel repository.
+
+### Diagramma infrastrutturale
+
+![diagram](https://user-images.githubusercontent.com/33182847/172502676-3eb1f9bd-1b73-42b2-b0ad-0aff6c182b78.jpg)
+
 ## Conclusioni
 
 Il progetto ci ha permesso di studiare a fondo il funzionamento di nodejs con il framework express e mettere in pratica le nozioni imparate sullo sviluppo agile e in team. Le feature di maggiore priorità sono state implementate e il testing si è rivelato cruciale per verificarne il funzionamento corretto.
