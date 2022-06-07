@@ -33,7 +33,7 @@ Link al documento [Google Sheets](https://docs.google.com/spreadsheets/d/1oDi7Os
 
 Durante questo secondo sprint sono state completate le funzionalità implementate (o parzialmente implementate) nel corso del primo sprint, e sono state aggiunte nuove funzionalità.
 
-Le funzionalità implementate sono state testate dal team. È stato inoltre implementato un processo di testing automatico (verrà discusso più nel dettaglio successivamente)
+Le funzionalità implementate sono state testate dal team. È stato inoltre attivato un processo di testing automatico (verrà discusso più nel dettaglio successivamente)
 
 Il front end è rimasto piuttosto rudimentale, seppur completamente funzionante. Il tempo è stato dedicato principalmente all'implementazione delle API.
 
