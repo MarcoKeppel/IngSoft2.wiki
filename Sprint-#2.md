@@ -82,7 +82,8 @@ Il funzionamento di tale azione automatizzata è descritto all'interno del file 
 
 ### Diagramma infrastrutturale
 
-![diagram](https://user-images.githubusercontent.com/33182847/172502676-3eb1f9bd-1b73-42b2-b0ad-0aff6c182b78.jpg)
+![diagram](https://user-images.githubusercontent.com/33182847/172503183-e81a795c-8e5c-44aa-88aa-a4d8ee9a4e10.jpg)
+
 
 ## Conclusioni
 
