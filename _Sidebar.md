@@ -24,6 +24,13 @@
 
 ## [Sprint #2][sprint-2]
 
+- Goal
+- Sprint Planning
+- Test Cases
+- Sprint Review
+- Product Backlog Refinement
+- Sprint Retrospective
+
 [home]: https://github.com/MarcoKeppel/IngSoft2/wiki/Home
 [general-info]: https://github.com/MarcoKeppel/IngSoft2/wiki/General-Info
 [sprint-1]: https://github.com/MarcoKeppel/IngSoft2/wiki/Sprint-%231
