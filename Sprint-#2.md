@@ -84,7 +84,6 @@ Il funzionamento di tale azione automatizzata è descritto all'interno del file 
 
 ![diagram](https://user-images.githubusercontent.com/33182847/172503183-e81a795c-8e5c-44aa-88aa-a4d8ee9a4e10.jpg)
 
-
 ## Conclusioni
 
 Il progetto ci ha permesso di studiare a fondo il funzionamento di nodejs con il framework express e mettere in pratica le nozioni imparate sullo sviluppo agile e in team. Le feature di maggiore priorità sono state implementate e il testing si è rivelato cruciale per verificarne il funzionamento corretto.
