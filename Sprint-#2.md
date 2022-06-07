@@ -41,6 +41,7 @@ Il front end è rimasto piuttosto rudimentale, seppur completamente funzionante.
 
 Cambiamenti al product backlog:
 - aggiunte alcune nuove funzionalità (`TODO:` descrivere quali, es. logout)
+- pagina del profilo utente
 
 ## Sprint Retrospective
 
@@ -51,3 +52,8 @@ Durante questo sprint sono state sperimentate tecniche di sviluppo agile. Durant
 
 Qualche "spunto" per iniziare al meglio il prossimo sprint (#2):
 - Definire un formato comune per Issues, Pull Requests, ..., in modo da rendere più coerenti Issues/PR creati da diversi membri del team. Questo aiuta ad identificare in maniera più efficiente i cambiamenti apportati al codice.
+
+## Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+
+## Conclusioni
+
