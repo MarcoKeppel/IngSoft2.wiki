@@ -30,6 +30,8 @@
 - Sprint Review
 - Product Backlog Refinement
 - Sprint Retrospective
+- Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+- Conclusioni
 
 [home]: https://github.com/MarcoKeppel/IngSoft2/wiki/Home
 [general-info]: https://github.com/MarcoKeppel/IngSoft2/wiki/General-Info
