@@ -9,7 +9,7 @@
 
 ## Team Members
 
-| Nome | Matricola | E-mail | GitHub |
+| Nome | E-mail | Matricola | GitHub |
 | --- | --- | --- | --- |
 | Keppel Marco | marco.keppel@studenti.unitn.it | 209948 | https://github.com/MarcoKeppel |
 | Lombardi Daniel | daniel.lombardi@studenti.unitn.it | 209754 | https://github.com/DanielLombardi27 |
