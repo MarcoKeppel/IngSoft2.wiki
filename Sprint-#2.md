@@ -40,7 +40,7 @@ Il front end è rimasto piuttosto rudimentale, seppur completamente funzionante.
 ## Product Backlog Refinement
 
 Cambiamenti al product backlog:
-- aggiunte alcune nuove funzionalità (`TODO:` descrivere quali, es. logout)
+- aggiunte alcune nuove funzionalità
 - pagina del profilo utente
 
 ## Sprint Retrospective
